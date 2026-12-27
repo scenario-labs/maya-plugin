@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/scenario-labs/maya-plugin/compare/maya-plugin-v0.2.1...maya-plugin-v0.2.2) (2026-12-27)
+
+
+### Continuous Integration
+
+* **ci:** let the link check through the site's firewall ([#46](https://github.com/scenario-labs/maya-plugin/issues/46)) ([c4c9b7c](https://github.com/scenario-labs/maya-plugin/commit/c4c9b7c725dd0711a70c7a3908ed010c326ffd8f))
+
 ## [0.2.1](https://github.com/scenario-labs/maya-plugin/compare/maya-plugin-v0.2.0...maya-plugin-v0.2.1) (2026-11-25)
 
 
