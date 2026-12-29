@@ -27,6 +27,20 @@ updates:
     commit-message:
       prefix: "chore(deps)"
     labels: ["dependencies"]
+  # The build of the site's 3D viewer (esbuild, three.js). The bundle is
+  # committed: rebuild it (AGENTS.md, Commands) when a pin changes.
+  - package-ecosystem: "npm"
+    directory: "/tools/site_viewer"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    groups:
+      site-viewer:
+        patterns: ["*"]
+    commit-message:
+      prefix: "chore(deps)"
+    labels: ["dependencies"]
   # The test group in pyproject.toml (pytest, coverage). The plug-in installs
   # no packages: it runs on Maya's Python, with truststore vendored.
   - package-ecosystem: "pip"
