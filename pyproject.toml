@@ -5,7 +5,7 @@ description = "Scenario for Maya: every Scenario model inside Autodesk Maya, for
 requires-python = ">=3.11"
 license = "MIT"
 
-# Test tools CI installs; Dependabot keeps the pins current.
+# Test tools CI installs; the weekly update job keeps the pins current.
 [dependency-groups]
 test = ["pytest==9.2.0", "coverage==7.17.2"]
 
