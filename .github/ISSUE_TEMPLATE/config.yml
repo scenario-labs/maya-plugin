@@ -7,7 +7,7 @@ contact_links:
     url: https://app.scenario.com
     about: Anything tied to your account is private. Use in-app support or support@scenario.com, not a public issue.
   - name: User guide
-    url: https://github.com/scenario-labs/maya-plugin/blob/main/README.md
+    url: https://github.com/scenario-labs/maya-plugin/blob/main/docs/USER_GUIDE.md
     about: Install, sign in, generate, edit a mesh of the scene, animate a character.
   - name: Documentation
     url: https://github.com/scenario-labs/maya-plugin/tree/main/docs
